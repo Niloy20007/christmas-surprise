@@ -1,0 +1,1795 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas Israt ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Great+Vibes&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #200914, #651b36, #260b20);
+    color: white;
+    font-family: Georgia, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    padding: 30px 20px;
+    max-width: 500px;
+    width: 90%;
+}
+
+.emoji {
+    font-size: 75px;
+    margin-bottom: 20px;
+    animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+    color: #ffd6df;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #f8dce5;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+button {
+    background: linear-gradient(135deg, #ff527b, #d91e55);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 25px #ff527b55;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* MUSIC BUTTON */
+
+#musicBtn {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    z-index: 10002;
+    background: linear-gradient(135deg, #a83f70, #632044);
+    border: 1px solid #ffc1d5;
+    padding: 11px 17px;
+    border-radius: 30px;
+    color: white;
+    font-size: 13px;
+    box-shadow: 0 4px 15px #0005;
+    cursor: pointer;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: rise 7s linear forwards;
+    opacity: 0.6;
+    pointer-events: none;
+    z-index: 10000;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* SNOWFALL */
+
+.snowflake {
+    position: fixed;
+    top: -30px;
+    color: white;
+    pointer-events: none;
+    user-select: none;
+    z-index: 10001;
+    animation: snowfall linear forwards;
+}
+
+@keyframes snowfall {
+    0% {
+        transform: translateY(-20px) translateX(0);
+        opacity: 0.9;
+    }
+    100% {
+        transform: translateY(110vh) translateX(35px);
+        opacity: 0.2;
+    }
+}
+
+/* SCREEN VISIBILITY */
+
+#welcome {
+    display: block;
+}
+
+#surprise {
+    display: none;
+}
+
+#giftMessage {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    background: #241410;
+    padding: 20px;
+    z-index: 9999;
+}
+
+/* LOVE LETTER */
+
+.letter {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    min-height: calc(100vh - 40px);
+    margin: 0 auto;
+    background:
+      radial-gradient(#a58b5b18 1px, transparent 1px),
+      linear-gradient(135deg, #f8edcf, #e9d6ac);
+    background-size: 9px 9px, 100% 100%;
+    color: #49301f;
+    border: 2px solid #c5a878;
+    padding: 45px 35px;
+    box-shadow: 0 5px 30px #0009;
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.letter h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 42px;
+    color: #742d2d;
+}
+
+.letter p {
+    font-family: 'Caveat', cursive;
+    font-size: 27px;
+    color: #49301f;
+}
+
+.letter-date {
+    text-align: right;
+    font-size: 20px !important;
+    color: #876b4d !important;
+    border-bottom: 1px solid #bda47e;
+    padding-bottom: 12px;
+    margin-bottom: 30px;
+}
+
+.signature {
+    text-align: right;
+    margin-top: 45px;
+    padding-right: 15px;
+}
+
+.signature p {
+    font-size: 24px;
+}
+
+.signature h2 {
+    font-size: 38px;
+    color: #742d2d;
+}
+
+.wax-seal {
+    width: 65px;
+    height: 65px;
+    background: radial-gradient(circle, #c83232, #801515);
+    border-radius: 50%;
+    color: #ffe5c0;
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 35px auto 0;
+    box-shadow: 0 4px 8px #0005, inset 0 2px 5px #ffffff55;
+    border: 3px solid #a52a2a;
+}
+
+.memory-next {
+    margin-top: 30px;
+}
+
+/* MEMORIES */
+
+#memories {
+    display: none;
+    max-width: 750px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px 20px;
+    background: linear-gradient(145deg, #351426, #170b18);
+    border: 1px solid #a64d70;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px #0008;
+    text-align: center;
+}
+
+#memories h2 {
+    font-family: 'Great Vibes', cursive;
+    color: #ffd1df;
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.memories-intro {
+    color: #f5c6d5;
+    font-family: 'Caveat', cursive;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.memory-date {
+    color: #e8a8c0;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin: 25px 0 15px;
+    text-transform: uppercase;
+}
+
+.chat {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+
+.chat-bubble {
+    max-width: 82%;
+    padding: 11px 15px;
+    border-radius: 17px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    margin-bottom: 0;
+}
+
+.chat-bubble.her {
+    align-self: flex-start;
+    background: #f4dce8;
+    color: #48263a;
+    border-bottom-left-radius: 4px;
+}
+
+.chat-bubble.me {
+    align-self: flex-end;
+    background: #a83f70;
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+.memory-caption {
+    color: #f7c4d5;
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    text-align: center;
+    margin: 18px 0 30px;
+}
+
+.memory-divider {
+    border: none;
+    border-top: 1px solid #87435f;
+    margin: 25px 0;
+}
+
+.back-button {
+    background: #633047;
+    margin: 15px 5px 0;
+}
+
+/* GALLERY */
+
+#gallery {
+    display: none;
+    max-width: 950px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 35px 20px;
+    background: linear-gradient(145deg, #351426, #170b18);
+    border: 1px solid #a64d70;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px #0008;
+}
+
+.gallery-heading {
+    margin-bottom: 35px;
+}
+
+.gallery-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.gallery-heading h2,
+.gallery-ending h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    color: #ffd1df;
+    margin-bottom: 12px;
+}
+
+.gallery-heading p,
+.gallery-ending p {
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    color: #f5c6d5;
+}
+
+.gallery-category {
+    margin: 35px 0 20px;
+}
+
+.gallery-category h3 {
+    color: #ffd1df;
+    font-family: 'Caveat', cursive;
+    font-size: 32px;
+}
+
+.gallery-category p {
+    color: #eab8ca;
+    font-family: 'Caveat', cursive;
+    font-size: 20px;
+    margin-bottom: 0;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 20px 0 35px;
+}
+
+.photo-card {
+    background: #f5e8d8;
+    padding: 10px 10px 18px;
+    border-radius: 5px;
+    box-shadow: 0 5px 18px #0006;
+    transform: rotate(-1deg);
+    transition: 0.3s;
+    color: #49301f;
+}
+
+.photo-card:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.photo-card:hover {
+    transform: translateY(-7px) rotate(0deg);
+}
+
+.photo-frame {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background: linear-gradient(135deg, #ead2d8, #c68a9d);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-card h3 {
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    color: #742d4b;
+    margin-top: 12px;
+}
+
+.photo-card p {
+    font-family: 'Caveat', cursive;
+    font-size: 18px;
+    color: #694c50;
+    margin: 5px 0 0;
+    line-height: 1.4;
+}
+
+.gallery-ending {
+    margin: 45px 0 25px;
+}
+
+/* MUSIC HINT */
+
+#musicHint {
+    position: fixed;
+    top: 58px;
+    right: 12px;
+    font-family: 'Caveat', cursive;
+    font-size: 17px;
+    color: #ffe8b0;
+    background: rgba(20, 35, 25, 0.85);
+    padding: 7px 13px;
+    border: 1px solid rgba(255, 220, 150, 0.5);
+    border-radius: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+    z-index: 10002;
+    text-align: center;
+    animation: musicHintGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes musicHintGlow {
+    from { box-shadow: 0 0 5px rgba(255, 220, 150, 0.2); }
+    to { box-shadow: 0 0 13px rgba(255, 220, 150, 0.5); }
+}
+
+/* QUIZ SCREEN */
+
+#quiz {
+    display: none;
+    position: fixed;
+    inset: 0;
+    overflow-y: auto;
+    padding: 85px 20px 30px;
+    background: linear-gradient(145deg, #351426, #170b18);
+    z-index: 9998;
+}
+
+.quiz-container {
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 30px 22px;
+    border: 1px solid #a64d70;
+    border-radius: 22px;
+    background: #351426;
+    box-shadow: 0 8px 30px #0008;
+}
+
+.quiz-container h2 {
+    font-family: 'Great Vibes', cursive;
+    color: #ffd1df;
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.quiz-intro {
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    color: #f5c6d5;
+    margin-bottom: 15px;
+}
+
+.quiz-progress {
+    color: #ffd1df;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.quiz-question {
+    font-size: 22px;
+    color: white;
+    margin: 25px 0;
+    line-height: 1.5;
+}
+
+.quiz-option {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    padding: 15px;
+    border: 1px solid #b65b7c;
+    border-radius: 15px;
+    background: #54233e;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.quiz-option.selected {
+    background: #a83f70;
+    border: 2px solid #ffd1df;
+}
+
+.quiz-message {
+    color: #ffd1df;
+    margin: 15px 0;
+    font-size: 14px;
+    min-height: 22px;
+}
+
+/* =================================
+   FINAL CHRISTMAS SURPRISE
+================================= */
+
+#finalSurprise {
+    display: none;
+    position: fixed;
+    inset: 0;
+    overflow-y: auto;
+    padding: 35px 20px;
+    background:
+        radial-gradient(ellipse at 50% 30%, #315b3d 0%, transparent 55%),
+        linear-gradient(135deg, #071d17, #123b2b, #071a16);
+    z-index: 10000;
+    isolation: isolate;
+}
+
+#finalSurprise::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 15% 20%, #ffe9a522 1px, transparent 3px),
+        radial-gradient(circle at 85% 30%, #ffe9a522 1px, transparent 3px),
+        radial-gradient(circle at 25% 75%, #ffe9a522 1px, transparent 3px),
+        radial-gradient(circle at 75% 80%, #ffe9a522 1px, transparent 3px);
+    background-size: 150px 150px;
+    z-index: -1;
+}
+
+.final-content {
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 15px 0 35px;
+    position: relative;
+}
+
+/* TREE AREA */
+
+.christmas-tree-area {
+    width: 260px;
+    height: 340px;
+    margin: 0 auto 5px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    opacity: 0;
+    transform: translateY(35px) scale(0.75);
+}
+
+#finalSurprise.active .christmas-tree-area {
+    animation: treeEntrance 1.5s ease-out forwards;
+}
+
+@keyframes treeEntrance {
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* TREE STAR */
+
+.tree-star {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 43px;
+    color: #ffe99a;
+    text-shadow: 0 0 10px #fff2a0, 0 0 25px #ffce42, 0 0 45px #ffbd36;
+    z-index: 5;
+    animation: starGlow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes starGlow {
+    from {
+        text-shadow: 0 0 8px #fff2a0, 0 0 18px #ffce42;
+        transform: translateX(-50%) scale(0.9);
+    }
+    to {
+        text-shadow: 0 0 18px #fff, 0 0 35px #ffce42, 0 0 55px #ffbd36;
+        transform: translateX(-50%) scale(1.12);
+    }
+}
+
+/* TREE LAYERS */
+
+.tree-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(110deg, #0d633b, #16834a 45%, #07502e);
+    filter: drop-shadow(0 5px 5px #0007);
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.tree-layer-one {
+    top: 42px;
+    width: 105px;
+    height: 100px;
+}
+
+.tree-layer-two {
+    top: 95px;
+    width: 165px;
+    height: 125px;
+}
+
+.tree-layer-three {
+    top: 158px;
+    width: 225px;
+    height: 145px;
+}
+
+/* TREE LIGHTS */
+
+.tree-lights {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.tree-lights-one {
+    top: 100px;
+    width: 75px;
+    height: 35px;
+    border-bottom: 3px dotted #ffe9a0;
+    filter: drop-shadow(0 0 5px #ffdc71);
+}
+
+.tree-lights-two {
+    top: 163px;
+    width: 135px;
+    height: 55px;
+    border-bottom: 3px dotted #ffe9a0;
+    filter: drop-shadow(0 0 5px #ffdc71);
+}
+
+.tree-lights-three {
+    top: 230px;
+    width: 190px;
+    height: 55px;
+    border-bottom: 3px dotted #ffe9a0;
+    filter: drop-shadow(0 0 5px #ffdc71);
+}
+
+/* TREE ORNAMENTS */
+
+.ornament {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    z-index: 4;
+    box-shadow: 0 0 9px currentColor;
+    animation: ornamentGlow 1.4s ease-in-out infinite alternate;
+}
+
+.ornament.red {
+    background: #ff5368;
+    color: #ff5368;
+}
+
+.ornament.gold {
+    background: #ffdf74;
+    color: #ffdf74;
+}
+
+.ornament.blue {
+    background: #9ceaff;
+    color: #9ceaff;
+}
+
+@keyframes ornamentGlow {
+    from { opacity: 0.65; }
+    to { opacity: 1; }
+}
+
+/* TREE TRUNK */
+
+.tree-trunk {
+    position: absolute;
+    top: 288px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 34px;
+    height: 42px;
+    background: linear-gradient(90deg, #58301b, #a66a36, #58301b);
+    border-radius: 3px;
+}
+
+/* GIFTS */
+
+.tree-gifts {
+    position: absolute;
+    top: 292px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 9px;
+    z-index: 4;
+}
+
+.gift-box {
+    width: 55px;
+    height: 43px;
+    border-radius: 4px;
+    position: relative;
+    box-shadow: 0 5px 10px #0005;
+}
+
+.gift-box::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 9px;
+    height: 100%;
+    background: #ffe7a0;
+}
+
+.gift-box::after {
+    content: "🎀";
+    position: absolute;
+    top: -22px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 23px;
+}
+
+.gift-one {
+    background: #b82e4f;
+    transform: rotate(-7deg);
+}
+
+.gift-two {
+    background: #e4b84d;
+    height: 53px;
+}
+
+.gift-three {
+    background: #267c55;
+    transform: rotate(7deg);
+}
+
+/* FINAL TEXT ANIMATIONS */
+
+.final-heading {
+    font-family: 'Great Vibes', cursive;
+    font-size: 53px;
+    color: #ffe4a3;
+    text-shadow: 0 0 15px #f6c65b66;
+    margin: 5px 0 15px;
+    opacity: 0;
+}
+
+.final-message {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    line-height: 1.6;
+    color: #f8e8d0;
+    max-width: 480px;
+    margin: 0 auto 18px;
+    opacity: 0;
+}
+
+.final-decoration {
+    font-size: 34px;
+    margin: 18px 0;
+    opacity: 0;
+}
+
+.final-signoff {
+    font-family: 'Caveat', cursive;
+    color: #f6d9b0;
+    font-size: 23px;
+    margin: 15px 0 0;
+    opacity: 0;
+}
+
+.final-name {
+    font-family: 'Great Vibes', cursive;
+    color: #ffcf88;
+    font-size: 45px;
+    margin-top: 5px;
+    text-shadow: 0 0 15px #ffcf8866;
+    opacity: 0;
+}
+
+/* STAGGERED ANIMATIONS */
+
+#finalSurprise.active .final-heading {
+    animation: textReveal 1s ease forwards;
+    animation-delay: 1.5s;
+}
+
+#finalSurprise.active .final-message {
+    animation: textReveal 1s ease forwards;
+    animation-delay: 2.3s;
+}
+
+#finalSurprise.active .final-decoration {
+    animation: textReveal 1s ease forwards;
+    animation-delay: 3.2s;
+}
+
+#finalSurprise.active .final-signoff {
+    animation: textReveal 1s ease forwards;
+    animation-delay: 3.8s;
+}
+
+#finalSurprise.active .final-name {
+    animation: textReveal 1s ease forwards;
+    animation-delay: 4.3s;
+}
+
+@keyframes textReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    #giftMessage {
+        padding: 10px;
+    }
+
+    .letter {
+        padding: 30px 18px;
+        font-size: 22px;
+    }
+
+    .letter p {
+        font-size: 24px;
+    }
+
+    .letter h2 {
+        font-size: 36px;
+    }
+
+    #memories,
+    #gallery {
+        padding: 25px 13px;
+    }
+
+    #memories h2 {
+        font-size: 38px;
+    }
+
+    .chat-bubble {
+        max-width: 90%;
+        font-size: 13px;
+    }
+
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .photo-card {
+        padding: 7px 7px 13px;
+    }
+
+    .photo-card h3 {
+        font-size: 20px;
+    }
+
+    .photo-card p {
+        font-size: 16px;
+    }
+
+    .gallery-heading h2,
+    .gallery-ending h2 {
+        font-size: 38px;
+    }
+
+    #musicBtn {
+        top: 10px;
+        right: 10px;
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+
+    #quiz {
+        padding: 75px 12px 20px;
+    }
+
+    .quiz-container {
+        padding: 25px 16px;
+    }
+
+    .quiz-container h2 {
+        font-size: 38px;
+    }
+
+    .quiz-question {
+        font-size: 20px;
+    }
+
+    .final-content {
+        padding-top: 20px;
+    }
+
+    .christmas-tree-area {
+        transform: scale(0.9);
+        transform-origin: top center;
+        margin-bottom: -20px;
+    }
+
+    .final-heading {
+        font-size: 43px;
+    }
+
+    .final-message {
+        font-size: 23px;
+    }
+
+    .final-name {
+        font-size: 40px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #finalSurprise.active .christmas-tree-area,
+    #finalSurprise.active .final-heading,
+    #finalSurprise.active .final-message,
+    #finalSurprise.active .final-decoration,
+    #finalSurprise.active .final-signoff,
+    #finalSurprise.active .final-name {
+        animation-duration: 0.01ms;
+        animation-delay: 0ms;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="bgMusic" loop preload="auto">
+    <source src="music/christmas.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn" onclick="toggleMusic()">
+    🎵 Music Off
+</button>
+
+<p id="musicHint">
+    ✨ A little music makes this moment special 🎶
+</p>
+
+<!-- WELCOME SCREEN -->
+
+<div class="container" id="welcome">
+
+    <div class="emoji">🎄</div>
+
+    <h1>Merry Christmas Israt ❤️</h1>
+
+    <p>
+        Hey, someone special!<br>
+        I made a little something for you.<br>
+        Are you ready for a surprise?
+    </p>
+
+    <button onclick="openSurprise()">
+        Open Your Surprise 🎁
+    </button>
+
+</div>
+
+<!-- SURPRISE SCREEN -->
+
+<div class="container" id="surprise">
+
+    <div class="emoji">🎀</div>
+
+    <h1>Hey Israt! ❤️</h1>
+
+    <p>
+        I just want to send you a little happiness,
+        lots of smiles and beautiful memories. ❤️<br>
+        You have to open it yourself! 🥰
+    </p>
+
+    <div id="gift" onclick="openGift()"
+         style="font-size:100px; cursor:pointer;">
+        🎁
+    </div>
+
+    <p>Tap the gift to open it ✨</p>
+
+</div>
+
+<!-- LETTER, MEMORIES AND GALLERY -->
+
+<div id="giftMessage">
+
+    <!-- LOVE LETTER -->
+
+    <div class="letter">
+
+        <div style="font-size:55px;">💌</div>
+
+        <h2>A Special Message!</h2>
+
+        <p class="letter-date">December 25, 2026</p>
+
+        <p>
+            Dear Honey ❤️<br><br>
+
+            Merry Christmas, my special person!
+
+            I don't know how to explain how special you are to me,
+            but I just wanted to make something different for you
+            this Christmas.<br><br>
+
+            Even a simple conversation with you can make an
+            ordinary day feel a little more beautiful.<br><br>
+
+            I hope this Christmas brings you endless happiness,
+            beautiful memories, and countless reasons to smile.<br><br>
+
+            I may not have a perfect gift for you, but I made
+            this little surprise with lots of care, just to
+            make you smile.<br><br>
+
+            Keep smiling, keep shining, and always remember
+            that you are special.<br><br>
+
+            Merry Christmas, Honey! 🎄❤️
+        </p>
+
+        <h2>You're Special! 🎄</h2>
+
+        <div class="signature">
+            <p>Forever yours,</p>
+            <h2>Niloy ❤️</h2>
+        </div>
+
+        <div class="wax-seal">♥</div>
+
+        <button class="memory-next" onclick="showMemories()">
+            Our Memories 💗
+        </button>
+
+    </div>
+
+    <!-- MEMORIES SCREEN -->
+
+    <section id="memories">
+
+        <div style="font-size:45px;">💌</div>
+
+        <h2>Our Little Memories</h2>
+
+        <p class="memories-intro">
+            Every beautiful story has a beginning...<br>
+            And this is where ours started. ❤️
+        </p>
+
+        <hr class="memory-divider">
+
+        <div class="memory-date">
+            Chapter 01 · How It All Started
+        </div>
+
+        <div class="chat">
+            <div class="chat-bubble me">Your glasses are hot! 🙂</div>
+            <div class="chat-bubble her">Your dp r werid</div>
+            <div class="chat-bubble her">Bahhh</div>
+            <div class="chat-bubble me">Tmi dipzol k like koro na 🙂</div>
+            <div class="chat-bubble her">Dur</div>
+            <div class="chat-bubble her">Weird lage oky</div>
+            <div class="chat-bubble me">I know, Change kore pelbo 🙂</div>
+            <div class="chat-bubble her">Setai bhalo</div>
+            <div class="chat-bubble me">Is it oky 🤗</div>
+            <div class="chat-bubble her">Yep</div>
+        </div>
+
+        <p class="memory-caption">
+            A simple compliment... and a funny little beginning. 😂❤️
+        </p>
+
+        <hr class="memory-divider">
+
+        <div class="memory-date">
+            Chapter 02 · The First Meeting Talks
+        </div>
+
+        <div class="chat">
+            <div class="chat-bubble her">Tmr shate dekha korte iccha korche</div>
+
+            <div class="chat-bubble me">
+                Owww...really.. Ctg theke aro kicu din pore jayta..
+                or we talk each other..kicu din age 😭😭
+            </div>
+
+            <div class="chat-bubble her">Ayyy ami ctg jabo</div>
+            <div class="chat-bubble her">School thake ki jani ekta ante hobe</div>
+            <div class="chat-bubble me">When</div>
+            <div class="chat-bubble her">Idk</div>
+            <div class="chat-bubble her">Date dibe</div>
+        </div>
+
+        <p class="memory-caption">
+            That little excitement of meeting each other... 🥹💕
+        </p>
+
+        <hr class="memory-divider">
+
+        <div class="memory-date">
+            Chapter 03 · Cute & Funny Moments
+        </div>
+
+        <div class="chat">
+            <div class="chat-bubble me">
+                Whyyy youuuu areeee soooo prettyyyyy..huh
+            </div>
+            <div class="chat-bubble her">Sm question😭</div>
+            <div class="chat-bubble me">I am not u areeeeeeee😭</div>
+            <div class="chat-bubble her">Mittha bolo knooo</div>
+            <div class="chat-bubble me">Acca tmi ki jano...?</div>
+            <div class="chat-bubble her">Na bolle kibabe janbo</div>
+            <div class="chat-bubble me">U are mine😊</div>
+        </div>
+
+        <hr class="memory-divider">
+
+        <div class="memory-date">
+            Chapter 04 · The Disturb Moments
+        </div>
+
+        <div class="chat">
+            <div class="chat-bubble me">Ooooiiiiiiii...</div>
+            <div class="chat-bubble me">Oi oi oi oi oi</div>
+            <div class="chat-bubble me">Oi</div>
+            <div class="chat-bubble me">Oi</div>
+            <div class="chat-bubble me">Oi</div>
+            <div class="chat-bubble me">Oi</div>
+            <div class="chat-bubble me">Ooooiiiiiiii</div>
+            <div class="chat-bubble her">Say</div>
+            <div class="chat-bubble me">What iss ur pblmmmmm😭</div>
+            <div class="chat-bubble her">amr tw problem na</div>
+            <div class="chat-bubble me">
+                Amr moner modde saradin ki koro😭 ektu bahire jaw😭
+            </div>
+        </div>
+
+        <p class="memory-caption">
+            Little talks, silly moments, and a lot of feelings. ❤️
+        </p>
+
+        <hr class="memory-divider">
+
+        <h2>And Our Story Continues... 💗</h2>
+
+        <p class="memories-intro">
+            These are just a few little moments.
+            I hope we create many more beautiful memories together.
+        </p>
+
+        <div style="font-size:45px; margin:20px;">
+            🥰 💕 🎄
+        </div>
+
+        <button onclick="showGallery()">
+            See Our Special Gallery 📸
+        </button>
+
+        <br>
+
+        <button class="back-button" onclick="backToLetter()">
+            Back to Letter 💌
+        </button>
+
+    </section>
+
+    <!-- GALLERY -->
+
+    <section id="gallery">
+
+        <div class="gallery-heading">
+
+            <div class="gallery-icon">📸</div>
+
+            <h2>The World Through My Eyes</h2>
+
+            <p>
+                A little collection of someone special.
+                Every picture tells a little story. ❤️
+            </p>
+
+        </div>
+
+        <div class="gallery-category">
+            <h3>Just You, Israt 💗</h3>
+            <p>Some faces make ordinary moments beautiful.</p>
+        </div>
+
+        <div class="photo-grid">
+
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="images/israt-1.jpg" alt="Israt's portrait">
+                </div>
+                <h3>The Most Beautiful View</h3>
+                <p>Some beauty is simply beyond words. ❤️</p>
+            </div>
+
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="images/israt-2.jpg" alt="Israt's portrait">
+                </div>
+                <h3>That Pretty Smile</h3>
+                <p>A smile worth remembering. 😊</p>
+            </div>
+
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="images/israt-3.jpg" alt="Israt's portrait">
+                </div>
+                <h3>Simply You</h3>
+                <p>Perfectly special, just the way you are. 💕</p>
+            </div>
+
+        </div>
+
+        <div class="gallery-category">
+            <h3>Our Little World 🥰</h3>
+            <p>A few moments imagined through AI.</p>
+        </div>
+
+        <div class="photo-grid">
+
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="images/couple-1.jpg" alt="AI couple artwork">
+                </div>
+                <h3>Just You & Me</h3>
+                <p>In a little world of our own. ❤️</p>
+            </div>
+
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="images/couple-2.jpg" alt="AI couple artwork">
+                </div>
+                <h3>A Beautiful Dream</h3>
+                <p>Some moments are beautiful even in imagination.</p>
+            </div>
+
+        </div>
+
+        <div class="gallery-category">
+            <h3>Our Anime World ✨</h3>
+            <p>Because even imagination deserves a little space.</p>
+        </div>
+
+        <div class="photo-grid">
+
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="images/anime-1.jpg" alt="Anime couple illustration">
+                </div>
+                <h3>Our Little Adventure</h3>
+                <p>Two souls, one beautiful story. 🌸</p>
+            </div>
+
+            <div class="photo-card">
+                <div class="photo-frame">
+                    <img src="images/anime-2.jpg" alt="Anime couple illustration">
+                </div>
+                <h3>Forever in a Frame</h3>
+                <p>A little anime magic. 💗</p>
+            </div>
+
+        </div>
+
+        <div class="gallery-ending">
+            <h2>Every Picture, A Little Feeling ❤️</h2>
+            <p>And this little collection is only the beginning...</p>
+        </div>
+
+        <button class="back-button" onclick="showMemories()">
+            Back to Memories 💗
+        </button>
+
+        <button class="back-button" onclick="backToLetter()">
+            Back to Letter 💌
+        </button>
+
+        <br>
+
+        <button onclick="startQuiz()">
+            Play a Little Game 🎮
+        </button>
+
+    </section>
+
+</div>
+
+<!-- QUIZ SCREEN -->
+
+<section id="quiz">
+
+    <div class="quiz-container">
+
+        <div style="font-size:45px;">🎄</div>
+
+        <h2>A Little Christmas Quiz</h2>
+
+        <p class="quiz-intro">
+            Let's see how well you know our little world! ❤️
+        </p>
+
+        <div class="quiz-progress" id="quizProgress">
+            Question 1 of 5
+        </div>
+
+        <div id="quizQuestion" class="quiz-question"></div>
+
+        <div id="quizOptions"></div>
+
+        <p id="quizMessage" class="quiz-message"></p>
+
+        <button id="nextQuizBtn" onclick="nextQuestion()">
+            Next Question ➜
+        </button>
+
+    </div>
+
+</section>
+
+<!-- FINAL SURPRISE -->
+
+<section id="finalSurprise">
+
+    <div class="final-content">
+
+        <!-- ANIMATED CHRISTMAS TREE -->
+
+        <div class="christmas-tree-area">
+
+            <div class="tree-star">★</div>
+
+            <div class="tree-layer tree-layer-one"></div>
+            <div class="tree-layer tree-layer-two"></div>
+            <div class="tree-layer tree-layer-three"></div>
+
+            <div class="tree-lights tree-lights-one"></div>
+            <div class="tree-lights tree-lights-two"></div>
+            <div class="tree-lights tree-lights-three"></div>
+
+            <!-- ORNAMENTS -->
+
+            <span class="ornament red" style="top:95px; left:126px;"></span>
+            <span class="ornament gold" style="top:130px; left:93px;"></span>
+            <span class="ornament blue" style="top:145px; left:155px;"></span>
+
+            <span class="ornament gold" style="top:180px; left:72px;"></span>
+            <span class="ornament red" style="top:195px; left:172px;"></span>
+            <span class="ornament blue" style="top:215px; left:120px;"></span>
+
+            <span class="ornament red" style="top:245px; left:45px;"></span>
+            <span class="ornament gold" style="top:258px; left:104px;"></span>
+            <span class="ornament blue" style="top:244px; left:188px;"></span>
+            <span class="ornament red" style="top:275px; left:145px;"></span>
+
+            <div class="tree-trunk"></div>
+
+            <!-- PRESENTS -->
+
+            <div class="tree-gifts">
+                <div class="gift-box gift-one"></div>
+                <div class="gift-box gift-two"></div>
+                <div class="gift-box gift-three"></div>
+            </div>
+
+        </div>
+
+        <!-- FINAL MESSAGE -->
+
+        <h2 class="final-heading">
+            Merry Christmas, Israt! ❤️
+        </h2>
+
+        <p class="final-message">
+            And that's the end of our little Christmas game! 🥰
+            <br><br>
+            I hope this little surprise made you smile.
+            May your days be filled with happiness,
+            laughter and beautiful memories.
+            <br><br>
+            Keep smiling, Israt! ❤️
+        </p>
+
+        <div class="final-decoration">
+            ✨ 💗 ❄️
+        </div>
+
+        <p class="final-signoff">
+            With lots of care,
+        </p>
+
+        <h2 class="final-name">
+            Niloy ❤️
+        </h2>
+
+    </div>
+
+</section>
+
+<script>
+
+/* GOOGLE SHEETS WEB APP URL */
+
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzf9dce5rZWVoKsVv_gExkqNbbI0Y3foe-8NGy4_xM1a2Hz7EwN4P8uzy1y3DJyaZXBsQ/exec";
+
+/* MUSIC CONTROL */
+
+async function toggleMusic() {
+
+    const music = document.getElementById("bgMusic");
+    const musicBtn = document.getElementById("musicBtn");
+
+    if (music.paused) {
+        try {
+            await music.play();
+            musicBtn.innerHTML = "🔊 Music On";
+        } catch (error) {
+            musicBtn.innerHTML = "🎵 Tap to Play";
+            console.log("Music could not start:", error);
+        }
+    } else {
+        music.pause();
+        musicBtn.innerHTML = "🎵 Music Off";
+    }
+}
+
+/* SCREEN FUNCTIONS */
+
+function openSurprise() {
+    document.getElementById("welcome").style.display = "none";
+    document.getElementById("surprise").style.display = "block";
+    document.getElementById("musicHint").style.display = "none";
+}
+
+function openGift() {
+    document.getElementById("surprise").style.display = "none";
+
+    document.getElementById("giftMessage").style.display = "block";
+
+    document.querySelector(".letter").style.display = "block";
+    document.getElementById("memories").style.display = "none";
+    document.getElementById("gallery").style.display = "none";
+
+    document.getElementById("giftMessage").scrollTop = 0;
+}
+
+function showMemories() {
+    document.querySelector(".letter").style.display = "none";
+    document.getElementById("memories").style.display = "block";
+    document.getElementById("gallery").style.display = "none";
+
+    document.getElementById("giftMessage").scrollTop = 0;
+}
+
+function showGallery() {
+    document.getElementById("memories").style.display = "none";
+    document.getElementById("gallery").style.display = "block";
+
+    document.getElementById("giftMessage").scrollTop = 0;
+}
+
+function backToLetter() {
+    document.getElementById("memories").style.display = "none";
+    document.getElementById("gallery").style.display = "none";
+
+    document.querySelector(".letter").style.display = "block";
+
+    document.getElementById("giftMessage").scrollTop = 0;
+}
+
+/* QUIZ QUESTIONS */
+
+const questions = [
+
+    {
+        question: "Who is your favourite person?",
+        options: ["Israt ❤️", "Niloy"]
+    },
+
+    {
+        question: "Do you love me?",
+        options: ["Yes, of course! ❤️", "No, not at all! 🙈"]
+    },
+
+    {
+        question: "Who misses whom more?",
+        options: ["Me 🥺", "You ❤️"]
+    },
+
+    {
+        question: "What would you choose for Christmas?",
+        options: ["A surprise gift 🎁", "A sweet letter 💌"]
+    },
+
+    {
+        question: "Will you keep our memories forever?",
+        options: ["Yes, always ❤️", "Definitely! 🥹"]
+    }
+
+];
+
+let currentQuestion = 0;
+let answers = [];
+let selectedAnswer = null;
+
+/* START QUIZ */
+
+function startQuiz() {
+
+    document.getElementById("giftMessage").style.display = "none";
+    document.getElementById("quiz").style.display = "block";
+
+    currentQuestion = 0;
+    answers = [];
+    selectedAnswer = null;
+
+    showQuestion();
+}
+
+/* SHOW QUESTION */
+
+function showQuestion() {
+
+    const question = questions[currentQuestion];
+
+    document.getElementById("quizProgress").innerText =
+        "Question " + (currentQuestion + 1) + " of " + questions.length;
+
+    document.getElementById("quizQuestion").innerText =
+        question.question;
+
+    document.getElementById("quizMessage").innerText = "";
+
+    document.getElementById("nextQuizBtn").innerText = "Next ➜";
+
+    const optionsBox = document.getElementById("quizOptions");
+
+    optionsBox.innerHTML = "";
+
+    selectedAnswer = null;
+
+    question.options.forEach(function(option) {
+
+        const button = document.createElement("button");
+
+        button.className = "quiz-option";
+        button.innerText = option;
+
+        button.onclick = function() {
+
+            selectedAnswer = option;
+
+            document.querySelectorAll(".quiz-option").forEach(function(item) {
+                item.classList.remove("selected");
+            });
+
+            button.classList.add("selected");
+        };
+
+        optionsBox.appendChild(button);
+
+    });
+
+}
+
+/* NEXT QUESTION OR SUBMIT */
+
+async function nextQuestion() {
+
+    if (!selectedAnswer) {
+        document.getElementById("quizMessage").innerText =
+            "Please select an answer first! ❤️";
+        return;
+    }
+
+    answers[currentQuestion] = selectedAnswer;
+
+    if (currentQuestion < questions.length - 1) {
+
+        currentQuestion++;
+        showQuestion();
+
+    } else {
+
+        await submitAnswers();
+
+    }
+
+}
+
+/* SUBMIT ANSWERS TO GOOGLE SHEETS */
+
+async function submitAnswers() {
+
+    const submitButton = document.getElementById("nextQuizBtn");
+    const message = document.getElementById("quizMessage");
+
+    if (
+        SCRIPT_URL === "PASTE_YOUR_WEB_APP_URL_HERE" ||
+        !SCRIPT_URL.includes("/exec")
+    ) {
+        message.innerText =
+            "Google Sheets URL is missing. Please contact Niloy.";
+        return;
+    }
+
+    submitButton.disabled = true;
+    submitButton.innerText = " Thank You Bby.. 💌";
+    message.innerText = "Love You too❤️";
+
+    const data = {
+        name: "Israt",
+        q1: answers[0],
+        q2: answers[1],
+        q3: answers[2],
+        q4: answers[3],
+        q5: answers[4]
+    };
+
+    try {
+
+        await fetch(SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: {
+                "Content-Type": "text/plain;charset=utf-8"
+            },
+            body: JSON.stringify(data)
+        });
+
+        message.innerText = "Thank you! Your answers have been sent. ❤️";
+
+        submitButton.innerText = "Opening your surprise... 🎁";
+
+        setTimeout(function() {
+
+            document.getElementById("quiz").style.display = "none";
+
+            const finalPage = document.getElementById("finalSurprise");
+
+            finalPage.style.display = "block";
+
+            // Restart the final page animations
+            finalPage.classList.remove("active");
+
+            void finalPage.offsetWidth;
+
+            finalPage.classList.add("active");
+
+            finalPage.scrollTop = 0;
+
+        }, 1800);
+
+    } catch (error) {
+
+        console.error("Submission error:", error);
+
+        message.innerText =
+            "Something went wrong. Please check your internet and try again.";
+
+        submitButton.disabled = false;
+        submitButton.innerText = "Try Again ❤️";
+
+    }
+
+}
+
+/* FLOATING HEARTS */
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (12 + Math.random() * 20) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(function() {
+        heart.remove();
+    }, 7000);
+
+}
+
+/* CHRISTMAS SNOWFALL */
+
+function createSnowflake() {
+
+    const snowflake = document.createElement("div");
+
+    const snowSymbols = ["❄", "❅", "❆"];
+
+    snowflake.className = "snowflake";
+
+    snowflake.innerHTML = snowSymbols[
+        Math.floor(Math.random() * snowSymbols.length)
+    ];
+
+    snowflake.style.left = Math.random() * 100 + "vw";
+    snowflake.style.fontSize = (10 + Math.random() * 12) + "px";
+
+    const duration = 5 + Math.random() * 5;
+
+    snowflake.style.animationDuration = duration + "s";
+
+    document.body.appendChild(snowflake);
+
+    setTimeout(function() {
+        snowflake.remove();
+    }, duration * 1000);
+
+}
+
+/* START EFFECTS */
+
+setInterval(createHeart, 700);
+setInterval(createSnowflake, 350);
+
+</script>
+
+</body>
+</html>
